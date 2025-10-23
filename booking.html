@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width , 
+        initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <meta name="description" content="Welcome to the most beautiful hotel in Egypt">
+        
+        <link rel="stylesheet" href="css/style.css">
+        <title> FourSeason Resosrt | Booking </title>
+        <script>
+            function validateEmailofstd() {
+              var emal = document.getElementById("email").value;
+              var re = /\S+@\S+\.\S+/;
+              if (re.test(emal)) {
+                return true;
+              } else {
+                alert("Please Enter a valid Email .");
+                return false;
+              }
+            }
+          </script>
+    </head>
+    <body>
+        <header>
+            <nav id="navbar">
+             <div class="container">
+                <h1 class="logo"><a href="index.html"></a>Four Season Resort</h1>
+                <ul>
+                    <li><a  href="index.html"> Home </a></li>
+                    <li><a  href="about.html"> About Us </a></li>
+                    <li><a href="info.html"> More Info </a></li>
+                    <li><a class="current" href="booking.html"> Booking </a></li>
+                    <li><a  href="contact.html"> Contact US </a></li>
+                </ul>
+              </div>
+            </nav>
+        </header>
+        <div class="Background">
+            <div class="booking-form">
+                <h2><span class="text-primary"> Hotel Booking Form </span></h2>
+                <form action="hotel.php" method="POST" onsubmit="validateEmailofstd">
+                    <label for="name"> Name : </label>
+                    <input type="text" name="name" id="name" required>
+
+                    <label for="Check-in"> Check-In Date : </label>
+                    <input type="date" name="Check-in" id="Check-in" required>
+
+                    <label for="Check-out"> Check-Out Date : </label>
+                    <input type="date" name="Check-out" id="Check-out" required>
+
+                    <label for="numberofpeople"> Number Of People : </label>
+                    <input type="numberofpeople" name="numberofpeople" id="numberofpeople" required>
+
+                    <label for="number"> Contact Number : </label>
+                    <input type="number" name="number" id="number" required>
+
+                    <label for="email"> E-Mail : </label>
+                    <input type="email" name="email" id="email" required>
+
+                    <label for="comment"> Comment : </label>
+                    <textarea type="comment" name="comment" id="comment" required> </textarea>
+
+                    <button  type="submit"> Submit </button>
+
+
+
+                </form>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        
+        <footer id="main-footer">
+            <p>Four Season Resort &copy; 2024, All Rights Reserved</p>
+        </footer>
+    </body>
+    </html>
